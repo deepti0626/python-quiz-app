@@ -1,0 +1,32 @@
+[
+    {
+        "question": "Which statement is used to stop a loop?",
+        "options": ["stop", "exit", "break", "return"],
+        "answer": "break"
+    },
+    {
+        "question": "What does the 'self' keyword represent in a Python class?",
+        "options": ["It refers to the class name", "It refers to the instance of the class", "It is a global variable", "It refers to the parent class"],
+        "answer": "It refers to the instance of the class"
+    },
+    {
+        "question": "Which library is used for creating GUI in Python?",
+        "options": ["Pandas", "Tkinter", "Numpy", "Matplotlib"],
+        "answer": "Tkinter"
+    },
+    {
+        "question": "Which block is used to handle errors in Python?",
+        "options": ["try...except", "do...while", "if...else", "catch...throw"],
+        "answer": "try...except"
+    },
+    {
+        "question": "Which keyword is used to import a module?",
+        "options": ["get", "require", "import", "include"],
+        "answer": "import"
+    },
+    {
+        "question": "What is the output of print('Hello'[0])?",
+        "options": ["H", "e", "l", "Error"],
+        "answer": "H"
+    }
+]

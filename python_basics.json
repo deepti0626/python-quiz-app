@@ -1,0 +1,32 @@
+[
+    {
+        "question": "Which of the following is the correct extension of the Python file?",
+        "options": [".python", ".pl", ".py", ".p"],
+        "answer": ".py"
+    },
+    {
+        "question": "What is the output of print(2 ** 3)?",
+        "options": ["6", "8", "9", "5"],
+        "answer": "8"
+    },
+    {
+        "question": "Which keyword is used to create a function in Python?",
+        "options": ["function", "def", "func", "define"],
+        "answer": "def"
+    },
+    {
+        "question": "How do you insert COMMENTS in Python code?",
+        "options": ["// this is a comment", "# this is a comment", "/* this is a comment */", "-- this is a comment"],
+        "answer": "# this is a comment"
+    },
+    {
+        "question": "What is the output of 10 // 3?",
+        "options": ["3.33", "3.0", "3", "0.33"],
+        "answer": "3"
+    },
+    {
+        "question": "Which of the following is NOT a valid variable name?",
+        "options": ["my_var", "var1", "1var", "_var"],
+        "answer": "1var"
+    }
+]

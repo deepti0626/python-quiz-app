@@ -1,0 +1,16 @@
+
+Category: Python Adv | Score: -1
+Category: Python Adv | Score: 4
+Category: Python Basics | Score: 19
+Category: Python Basics | Score: 14
+Category: Python Ds | Score: 14
+Category: Python Ds | Score: 4
+Category: Python Adv | Score: 4
+Category: Python Adv | Score: 4
+Category: Python Adv | Score: 4
+Category: Python Ds | Score: 4
+Category: Python Adv | Score: 4
+Category: Python Adv | Score: 0
+Category: Python Adv | Score: 14
+Category: Python Basics | Score: 4
+Category: Python Ds | Score: -1

@@ -1,0 +1,32 @@
+[
+    {
+        "question": "Which of the following is used to define a 'List' in Python?",
+        "options": ["( )", "[ ]", "{ }", "< >"],
+        "answer": "[ ]"
+    },
+    {
+        "question": "Which collection is ordered, changeable, and allows duplicate members?",
+        "options": ["Set", "Dictionary", "Tuple", "List"],
+        "answer": "List"
+    },
+    {
+        "question": "How do you start writing an empty dictionary in Python?",
+        "options": ["d = []", "d = ()", "d = {}", "d = set()"],
+        "answer": "d = {}"
+    },
+    {
+        "question": "Which method is used to remove the last element from a list?",
+        "options": ["remove()", "delete()", "pop()", "discard()"],
+        "answer": "pop()"
+    },
+    {
+        "question": "Which collection does NOT allow duplicate members?",
+        "options": ["List", "Tuple", "Set", "None of these"],
+        "answer": "Set"
+    },
+    {
+        "question": "What is the result of len(['a', 'b', 'c'])?",
+        "options": ["2", "3", "4", "Error"],
+        "answer": "3"
+    }
+]
